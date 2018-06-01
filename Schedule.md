@@ -1,7 +1,7 @@
 ## Class Schedule
 | Tues | Thurs | Friday |
 |:-----|:------|:-------|
-|1/9: Course Introduction | 1/11: [mbed overview](lectures/lecture_1.pdf) | 1/12: [[Startup Lab (serial/led)|Lab1]]|
+|1/9: Course Introduction | 1/11: [mbed overview](lectures/lecture_1.pdf) | 1/12: [Startup Lab (serial/led)](Lab1.md)|
 | 1/16: [Ohm's Law](lectures/lecture_2.pdf) | 1/18: [Resistor Networks, KCL, KVL](lectures/lecture_3.pdf)  | 1/19: [[Multimeter Lab|Lab2]]  |
 | 1/23: [Reactive Components (capacitors/inductors)](lectures/lecture_4.pdf) | 1/25: [Analog Filters](lectures/lecture_5.pdf) | 1/26: [Oscilloscope/Analog Filter](Lab3) |
 | 1/30: [Circuit Board Design Overview](lectures/lecture_6.pdf) | 2/1: [Eagle Schematic Capture](lectures/lecture_7.pdf) | 2/2: [[Eagle Schematic/Component|lab4]] |
